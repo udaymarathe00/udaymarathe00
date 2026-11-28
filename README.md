@@ -48,7 +48,7 @@ I turn raw data into clean, reliable datasets and clear, interactive dashboards.
 *Power BI · DAX*
 - 3-page dashboard (Home, Best/Worst Sellers, Summary) with 43 visuals covering sales KPIs and top and bottom performing items
 - Modelled 48K+ order records into 1 fact and 3 dimension tables with 22 DAX measures and 12 calculated columns
-### 🛍️ [Consumer Shopping Trends – Shopper Insights Dashboard](https://github.com/udaymarathe00/REPO-NAME-3)
+### 🛍️ [Consumer Shopping Trends – Shopper Insights Dashboard](https://github.com/udaymarathe00/Shopper_Insights_Dashboard)
 *Power BI · DAX*
 - 3-page dark-themed dashboard (Overview, Shopping Behaviour, Customer Segment) with 32 visuals analysing shopping behaviour
 - Modelled customer data into 1 fact and 5 dimension tables with 14 DAX measures and a Key Insight banner on each page
