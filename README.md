@@ -1,4 +1,4 @@
-# Hi, I'm Uday Marathe 👋
+# Hi, I'm Uday Marathe 
  
 **Data Analyst | Data Engineering Intern** based in Vadodara, Gujarat, India.
  
